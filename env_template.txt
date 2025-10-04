@@ -1,0 +1,9 @@
+MONGO_URI=mongodb+srv://USERNAME:PASSWORD@ritikcluster.vgmfhmb.mongodb.net/bus_booking?retryWrites=true&w=majority&appName=RitikCluster
+GOOGLE_CLIENT_ID=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
+ACCESS_TOKEN_SECRET=asdasdwad
+ACCESS_TOKEN_EXPIRY=1d
+REFRESH_TOKEN_SECRET=adwasdadsdwa
+REFRESH_TOKEN_EXPIRY=30d
+COOKIE_PASSWORD=10932109238091lk123lk1n2lk3n1ln2l3k1n2lk3n121kln
+ADMIN_LOGIN_EMAIL=ritik@gmail.com
+ADMIN_LOGIN_PASSWORD=12345678
